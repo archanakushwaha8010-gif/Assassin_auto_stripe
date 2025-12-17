@@ -1,0 +1,6 @@
+{
+  "name": "card-tester",
+  "scripts": {
+    "start": "php -S 0.0.0.0:$PORT card_tester.php"
+  }
+}
